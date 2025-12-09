@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+
+# VS Code klasörü
+.vscode/
+
+# MacOS gizli dosyası
+.DS_Store
+
+# Virtual environment
+venv/
+env/
